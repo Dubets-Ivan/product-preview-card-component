@@ -16,7 +16,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: [Solution URL here](https://github.com/Dubets-Ivan/product-preview-card-component/)
-- Live Site URL: [Live site URL here]([https://your-live-site-url.com](https://dubets-ivan.github.io/product-preview-card-component/))
+- Live Site URL: [Live site URL here](https://dubets-ivan.github.io/product-preview-card-component/)
 
 ## My process
 
